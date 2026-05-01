@@ -1,0 +1,161 @@
+:root{
+    --main:rgb(240,240,255)
+}
+
+body{
+    /* background:  linear-gradient(to bottom,rgb(30, 30, 30),rgb(20,20,20),rgb(10,10,10),rgb(0,0,0)) no-repeat ; */
+    background-size: cover;
+    background-attachment: fixed;
+    min-width: 100vw;
+    min-height: 100vh;
+     margin-left: 120px; /* To prevent content from merging with the fixed sidebar */
+    padding: 0%;
+    transition: background-color 1.5s ease;
+}
+
+#sidebar{
+    display: block;
+    width: fit-content;
+    height: 100vh;
+    position: fixed;
+    left: 0px;
+    top:0px;
+    backdrop-filter: blur(300px);
+    justify-content:center;
+    align-content:column;
+    margin-top: 0px;
+    margin-left: 0px;
+    margin-bottom: 0%;
+    margin-right: 20px;
+    padding: 1%;
+    border: 2px solid black ;
+    border-radius: 1%;
+    background-color: rgba(0,0,0,0.2);
+    perspective: 800px;
+    font-size: large;
+    font-weight: bold;
+    font-family:'Courier New', Courier, monospace;
+    align-items: space-around;
+    color: var(--main);
+}
+
+
+#clear {
+display: block;
+    justify-content: center;
+    align-content: center;
+    margin-top: 50%;
+    margin-left: auto;
+    width: 50px;
+    height: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(255, 255, 255);
+    border: 3px solid black;  
+}
+
+#add{ 
+  display: block;
+    justify-content: center;
+    align-content: center;
+    width: 42px;
+    height: 42px;
+    background-color: rgb(0, 0, 0);  
+  transform: scale(1.1) ;
+  transition: transform 0.5s ease-in-out,background-color 0.5s ease-in-out;
+  border-radius: 50%;
+
+}
+
+#add:hover{
+    transform: scale(1.5) rotate(360deg);    
+}
+
+#addIcon{
+    display: block;
+justify-self: center;
+align-self: center;
+}
+
+
+#subtract{ 
+    display: block;
+    justify-content: center;
+    align-content: center;
+    margin-top: 50%;
+    width: 42px;
+    height: 42px;
+    background-color: rgb(0, 0, 0);
+  transform: scale(1.1) ;
+  transition: transform 0.5s ease-in-out,background-color 0.5s ease-in-out;
+  border-radius: 50%;
+  box-shadow: 3px,30px,red;
+}
+
+#subtract:hover{
+    transform: scale(1.5) rotate(360deg);    
+}
+
+#subtractIcon{
+    display: block;
+justify-self: center;
+align-self: center;
+}
+
+.card{
+    margin:clamp(2%,3%,5%);
+    background-color: aliceblue;
+    display:inline-block;
+    width:clamp(10%,20%,30%);
+    height:clamp(80%,90%,100%);
+    border-radius: 4%;
+    border-width: 2px;
+    border-style: solid;
+    border-color: rgb(0, 0, 0);
+    transition: box-shadow 0.5s ease-in-out,transform 0.5s ease-in-out;
+    box-shadow: 10px 10px 0px 3px rgba(0, 0, 0, 0.2)
+}
+
+.card:hover{
+   box-shadow: -10px 10px 0px 5px rgba(0, 0, 0, 0.4);
+   transform: perspective(800px) scale(1.1);
+}
+   
+
+.input1{
+    display: flex;
+    font-family: 'Times New Roman', Times, serif;
+   font-size: clamp(5px, 20px,33px);
+    padding: 2%;
+    position: relative;
+    width:94%;
+    height: 10px;
+    border: 2px;
+    border-radius: 2%;
+    border-color: black;
+    border-style: solid;
+}
+
+.input2{
+    resize:vertical;
+    max-height:50vh;
+    margin-top: 0.2%;
+    display: flex;
+    font-family: Arial, Helvetica, sans-serif;
+font-size: clamp(7px, 22px, 35px);
+    font-style: bold;
+    position:relative;
+    left:0%;
+    right:10%;
+    width: 95%;
+    height:89%;
+    border:2px,black,solid;
+    border-radius: 2%;
+    border-color: black;
+    border-style: solid;
+
+}
+
+
+@media screen {
+    
+}
